@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Moura Cartuchos">
+  <rect x="2" y="2" width="96" height="96" rx="22" fill="#F0D010"/>
+  <!-- Letra "M" (MOURA) -->
+  <path d="M18 72 L18 27 L33 27 L50 50 L67 27 L82 27 L82 72 L68 72 L68 49 L55 66 L45 66 L32 49 L32 72 Z"
+        fill="#F02030"/>
+  <!-- Onda ciano (assinatura da marca) -->
+  <path d="M14 83 Q30 74 50 82 T86 82" fill="none" stroke="#00A0E0" stroke-width="6" stroke-linecap="round"/>
+</svg>

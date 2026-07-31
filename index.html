@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Ativa animações de entrada só quando há JS (evita "flash" e mantém acessível sem JS) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- ====== SEO BÁSICO ====== -->
+  <title>Moura Cartuchos | Manutenção e Recarga de Impressoras em Taubaté e Região</title>
+  <meta name="description" content="Serviços personalizados de manutenção e recarga em impressoras de tanque e a laser. Atendemos em Taubaté e Região com busca e entrega do equipamento em domicílio. Fale no WhatsApp!" />
+  <meta name="keywords" content="manutenção de impressoras, recarga de cartucho, recarga de toner, impressora de tanque, impressora a laser, assistência técnica impressora, Taubaté, Moura Cartuchos" />
+  <meta name="author" content="Moura Cartuchos" />
+  <meta name="theme-color" content="#F0D010" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mouracartuchos.com/" />
+
+  <!-- ====== OPEN GRAPH / REDES SOCIAIS ====== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Moura Cartuchos" />
+  <meta property="og:title" content="Moura Cartuchos | Manutenção e Recarga de Impressoras" />
+  <meta property="og:description" content="Serviços personalizados em impressoras de tanque e a laser. Buscamos e entregamos o seu equipamento em casa. Taubaté e Região." />
+  <meta property="og:url" content="https://mouracartuchos.com/" />
+  <meta property="og:image" content="assets/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Moura Cartuchos | Manutenção e Recarga de Impressoras" />
+  <meta name="twitter:description" content="Serviços personalizados em impressoras de tanque e a laser. Taubaté e Região, com busca e entrega em domicílio." />
+  <meta name="twitter:image" content="assets/img/og-image.jpg" />
+
+  <!-- ====== FAVICON ====== -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <!-- ====== FONTES ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ====== ESTILOS ====== -->
+  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+
+  <!-- ====== DADOS ESTRUTURADOS (SEO) ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Moura Cartuchos",
+    "description": "Serviços personalizados de manutenção e recarga em impressoras de tanque e a laser, com busca e entrega do equipamento em domicílio.",
+    "url": "https://mouracartuchos.com/",
+    "image": "https://mouracartuchos.com/assets/img/og-image.jpg",
+    "telephone": "+5512982728189",
+    "priceRange": "$$",
+    "areaServed": {
+      "@type": "City",
+      "name": "Taubaté",
+      "containedInPlace": { "@type": "State", "name": "São Paulo" }
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Taubaté",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de impressora de tanque" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de impressora a laser" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recarga de tinta (impressora de tanque)" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recarga de toner (impressora a laser)" } }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <span id="topo" aria-hidden="true"></span>
+
+  <!-- Pular para conteúdo (acessibilidade) -->
+  <a class="skip-link" href="#servicos">Pular para o conteúdo</a>
+
+  <!-- ============================================================
+       CABEÇALHO / NAVEGAÇÃO
+  ============================================================ -->
+  <header class="site-header" id="header">
+    <div class="container header__inner">
+      <a href="#topo" class="header__logo" aria-label="Moura Cartuchos — Início">
+        <img src="assets/img/logo.png" alt="Moura Cartuchos" width="180" height="90" />
+      </a>
+
+      <nav class="header__nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn--wpp header__cta"
+         href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20manuten%C3%A7%C3%A3o%20de%20impressoras."
+         target="_blank" rel="noopener">
+        <svg class="ico-wpp" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         1. HERO
+    ============================================================ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">
+            <span class="dot"></span> Impressoras de tanque e a laser
+          </p>
+
+          <h1 class="hero__title">
+            Oferecemos serviços <span class="hl">personalizados</span> em todas as impressoras de
+            <span class="hl">tanque</span> e a <span class="hl">laser</span>.
+          </h1>
+
+          <p class="hero__lead">
+            Assistência técnica especializada em <strong>manutenção e recarga</strong>.
+            Buscamos e entregamos o seu equipamento em&nbsp;casa
+            <a href="#atendimento" class="asterisk" title="Consulte condições">*</a>
+            para você não parar de imprimir.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--wpp btn--lg"
+               href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20manuten%C3%A7%C3%A3o%20de%20impressoras."
+               target="_blank" rel="noopener">
+              <svg class="ico-wpp" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#servicos">Ver serviços</a>
+          </div>
+
+          <ul class="hero__badges" aria-label="Diferenciais">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Busca e entrega em domicílio*</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Atendimento em Taubaté e Região</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Orçamento rápido pelo WhatsApp</li>
+          </ul>
+        </div>
+
+        <!-- Ilustração da impressora (SVG customizado, cores da marca) -->
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__art-blob"></div>
+          <svg class="printer" viewBox="0 0 460 420" xmlns="http://www.w3.org/2000/svg">
+            <!-- sombra -->
+            <ellipse cx="230" cy="392" rx="165" ry="20" fill="#305060" opacity=".12"/>
+            <!-- folha impressa saindo pelo topo -->
+            <g class="printer__paper">
+              <rect x="150" y="34" width="160" height="150" rx="8" fill="#ffffff" stroke="#dfe6ea" stroke-width="2"/>
+              <rect x="170" y="62" width="120" height="10" rx="5" fill="#F02030"/>
+              <rect x="170" y="86" width="120" height="8" rx="4" fill="#305060" opacity=".55"/>
+              <rect x="170" y="106" width="90" height="8" rx="4" fill="#305060" opacity=".35"/>
+              <rect x="170" y="132" width="120" height="8" rx="4" fill="#00A0E0" opacity=".7"/>
+              <rect x="170" y="152" width="70" height="8" rx="4" fill="#305060" opacity=".3"/>
+            </g>
+            <!-- tampa superior -->
+            <rect x="118" y="150" width="224" height="34" rx="14" fill="#3a6070"/>
+            <!-- slot de papel -->
+            <rect x="168" y="168" width="124" height="8" rx="4" fill="#22404e"/>
+            <!-- corpo -->
+            <rect x="96" y="176" width="268" height="150" rx="22" fill="#305060"/>
+            <rect x="96" y="176" width="268" height="150" rx="22" fill="url(#bodyShade)"/>
+            <!-- painel frontal -->
+            <rect x="120" y="206" width="220" height="52" rx="12" fill="#22404e"/>
+            <circle cx="146" cy="232" r="9" fill="#F02030"/>
+            <circle cx="146" cy="232" r="9" fill="none" stroke="#ff5a63" stroke-width="2"/>
+            <rect x="172" y="223" width="84" height="18" rx="9" fill="#00A0E0"/>
+            <rect x="270" y="226" width="12" height="12" rx="3" fill="#F0D010"/>
+            <rect x="290" y="226" width="12" height="12" rx="3" fill="#3a6070"/>
+            <!-- papel saindo na bandeja -->
+            <rect x="150" y="286" width="160" height="30" rx="5" fill="#ffffff" stroke="#dfe6ea" stroke-width="2"/>
+            <rect x="150" y="300" width="160" height="16" rx="4" fill="#eef2f4"/>
+            <!-- gota de tinta ciano (recarga) -->
+            <g class="printer__drop">
+              <path d="M386 96c0 13-9 22-20 22s-20-9-20-22c0-13 20-34 20-34s20 21 20 34z" fill="#00A0E0"/>
+              <ellipse cx="373" cy="106" rx="5" ry="7" fill="#ffffff" opacity=".45"/>
+            </g>
+            <!-- brilho amarelo (manutenção / novo) -->
+            <path class="printer__spark" d="M92 96l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#F0D010"/>
+            <defs>
+              <linearGradient id="bodyShade" x1="0" y1="176" x2="0" y2="326" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".10"/>
+                <stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Onda divisória (assinatura da marca) -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path class="wave-divider__line" d="M0,64 C240,104 480,24 720,54 C960,84 1200,44 1440,64" fill="none" stroke="#00A0E0" stroke-width="6"/>
+          <path d="M0,72 C240,112 480,32 720,62 C960,92 1200,52 1440,72 L1440,120 L0,120 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Faixa de destaque rápido
+    ============================================================ -->
+    <section class="strip" aria-label="Resumo dos serviços">
+      <div class="container strip__grid">
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V4h12v5M6 18h12v-4H6v4zM6 14H4a2 2 0 01-2-2V11a2 2 0 012-2h16a2 2 0 012 2v1a2 2 0 01-2 2h-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <strong>Tanque &amp; Laser</strong>
+            <span>Todas as marcas e modelos</span>
+          </div>
+        </div>
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h13V6H3v7zm13 0l4 4M1 17h2m3 0a2 2 0 104 0m4 0a2 2 0 104 0M16 8h3l2 4v5h-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <strong>Busca &amp; Entrega</strong>
+            <span>Levamos e trazemos em casa*</span>
+          </div>
+        </div>
+        <div class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <div>
+            <strong>Taubaté e Região</strong>
+            <span>Atendimento local de confiança</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. SERVIÇOS
+    ============================================================ -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">O que fazemos</p>
+          <h2 class="section__title">Nossos serviços</h2>
+          <p class="section__sub">
+            Cuidamos da sua impressora do início ao fim — manutenção completa e recarga,
+            tanto em equipamentos de <strong>tanque de tinta</strong> quanto <strong>a laser</strong>.
+          </p>
+        </header>
+
+        <div class="cards">
+          <!-- Manutenção tanque -->
+          <article class="card">
+            <div class="card__icon card__icon--red">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.1-.4-.4-2.1 2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="card__title">Manutenção — Tanque</h3>
+            <p class="card__text">
+              Revisão completa, limpeza de cabeçotes, desobstrução e ajustes para
+              acabar com falhas e borrões nas impressões de tanque.
+            </p>
+            <a class="card__link"
+               href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20manuten%C3%A7%C3%A3o%20para%20impressora%20de%20tanque."
+               target="_blank" rel="noopener">Solicitar orçamento →</a>
+          </article>
+
+          <!-- Manutenção laser -->
+          <article class="card">
+            <div class="card__icon card__icon--navy">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 19h10v-5H7v5zM7 14H5a2 2 0 01-2-2v-1a2 2 0 012-2h14a2 2 0 012 2v1a2 2 0 01-2 2h-2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="11.5" r="1" fill="currentColor"/></svg>
+            </div>
+            <h3 class="card__title">Manutenção — Laser</h3>
+            <p class="card__text">
+              Diagnóstico e reparo de impressoras a laser: limpeza interna, troca de
+              peças de desgaste e regulagem para impressões nítidas.
+            </p>
+            <a class="card__link"
+               href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20manuten%C3%A7%C3%A3o%20para%20impressora%20a%20laser."
+               target="_blank" rel="noopener">Solicitar orçamento →</a>
+          </article>
+
+          <!-- Recarga de tinta -->
+          <article class="card">
+            <div class="card__icon card__icon--cyan">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 10a6 6 0 01-12 0c0-3.5 6-10 6-10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 13a3 3 0 003 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card__title">Recarga de Tinta</h3>
+            <p class="card__text">
+              Abastecimento do tanque de tinta com produto de qualidade, deixando sua
+              impressora pronta para render muito mais páginas.
+            </p>
+            <a class="card__link"
+               href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20recarregar%20a%20tinta%20da%20minha%20impressora%20de%20tanque."
+               target="_blank" rel="noopener">Solicitar orçamento →</a>
+          </article>
+
+          <!-- Recarga de toner -->
+          <article class="card">
+            <div class="card__icon card__icon--red">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13a3 3 0 013 3v2a3 3 0 01-3 3H4zM4 8l2.5-3H15M8 12h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="card__title">Recarga de Toner</h3>
+            <p class="card__text">
+              Recarga e recondicionamento de toner para impressoras a laser, com economia
+              real e a mesma qualidade de impressão.
+            </p>
+            <a class="card__link"
+               href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20recarregar%20o%20toner%20da%20minha%20impressora%20a%20laser."
+               target="_blank" rel="noopener">Solicitar orçamento →</a>
+          </article>
+        </div>
+
+        <p class="section__note">
+          <strong>Atenção:</strong> a Moura Cartuchos é especializada em <em>serviços</em> —
+          manutenção e recarga. Cada atendimento é personalizado para o seu equipamento.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. ATENDIMENTO / COMO FUNCIONA
+    ============================================================ -->
+    <section class="section section--tint" id="atendimento">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Sem sair de casa</p>
+          <h2 class="section__title">Como funciona o atendimento</h2>
+          <p class="section__sub">
+            Você não precisa se deslocar: nós buscamos, resolvemos e devolvemos a sua
+            impressora funcionando.
+          </p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3 class="step__title">Você chama no WhatsApp</h3>
+            <p class="step__text">Conte o problema ou o que precisa. O orçamento é rápido e sem compromisso.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3 class="step__title">Buscamos na sua casa</h3>
+            <p class="step__text">Agendamos a retirada do equipamento no endereço mais cômodo para você.<a href="#nota-condicoes" class="asterisk">*</a></p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3 class="step__title">Fazemos o serviço</h3>
+            <p class="step__text">Manutenção ou recarga com cuidado, usando produtos de qualidade.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">4</span>
+            <h3 class="step__title">Entregamos funcionando</h3>
+            <p class="step__text">Devolvemos a impressora pronta para uso, direto na sua porta.<a href="#nota-condicoes" class="asterisk">*</a></p>
+          </li>
+        </ol>
+
+        <div class="area">
+          <div class="area__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <div class="area__text">
+            <h3>Atendemos em Taubaté e Região</h3>
+            <p>
+              O atendimento é técnico e domiciliar — <strong>com busca e entrega do seu
+              equipamento em casa.</strong>
+              <span id="nota-condicoes" class="area__note">*Consulte condições e área de cobertura pelo WhatsApp.</span>
+            </p>
+          </div>
+          <a class="btn btn--wpp"
+             href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20atendem%20na%20minha%20regi%C3%A3o%20e%20sobre%20a%20busca%20e%20entrega."
+             target="_blank" rel="noopener">
+            <svg class="ico-wpp" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+            Verificar minha região
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. CTA FINAL
+    ============================================================ -->
+    <section class="cta" id="contato">
+      <div class="container cta__inner">
+        <h2 class="cta__title">Sua impressora precisa de atenção?</h2>
+        <p class="cta__sub">
+          Fale agora com a Moura Cartuchos. Atendimento rápido pelo WhatsApp para toda
+          Taubaté e Região.
+        </p>
+        <a class="btn btn--wpp btn--xl"
+           href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20manuten%C3%A7%C3%A3o%20de%20impressoras."
+           target="_blank" rel="noopener">
+          <svg class="ico-wpp" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+          Falar no WhatsApp
+        </a>
+        <p class="cta__phone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.4 2.1L8 9.6a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.4c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          (12) 98272-8189
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo-badge.jpg" alt="Moura Cartuchos" width="76" height="76" class="footer__badge" />
+        <p class="footer__desc">
+          Serviços personalizados de manutenção e recarga em impressoras de tanque e a laser.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Atendimento</h4>
+        <p>Taubaté e Região — SP</p>
+        <p>Atendimento técnico e domiciliar</p>
+        <p class="footer__mini">Busca e entrega em casa *consulte condições</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Fale com a gente</h4>
+        <a class="footer__wpp"
+           href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20manuten%C3%A7%C3%A3o%20de%20impressoras."
+           target="_blank" rel="noopener">
+          <svg class="ico-wpp" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+          (12) 98272-8189
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="ano">2026</span> Moura Cartuchos — Manutenção e recarga de impressoras. Todos os direitos reservados.</p>
+      <p class="footer__credit">Desenvolvido por <a href="https://www.jeffersoneva.com" target="_blank" rel="noopener">Jefferson Eva</a></p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BOTÃO FLUTUANTE DE WHATSAPP
+  ============================================================ -->
+  <a class="wpp-float"
+     href="https://wa.me/5512982728189?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20manuten%C3%A7%C3%A3o%20de%20impressoras."
+     target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <span class="wpp-float__pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9C29 8.3 23.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a9.6 9.6 0 01-1.5-5.2c0-5.4 4.5-9.8 10-9.8s10 4.4 10 9.8-4.5 9.8-9.9 9.8zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-1.3 1.4-1 3.3.1 5 .3.4 2.2 3.6 5.5 5 .8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+    <span class="wpp-float__label">Fale conosco</span>
+  </a>
+
+  <script src="assets/js/main.js?v=1" defer></script>
+</body>
+</html>
